@@ -43,3 +43,4 @@ my_list.display()
 my_list.binary_search(105)
 s = Student(103, "Test", 19, "CSE", 150)
 
+my_list.binary_search(102)

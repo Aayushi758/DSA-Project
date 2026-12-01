@@ -104,9 +104,15 @@ class LinkedList:
     def binary_search(self, student_id):
         records = []
         current = self.head
+    def binary_search(self, student_id):
+        records = []
+        current = self.head
+
         while current is not None:
             records.append(current.data)
             current = current.next
+
+        records.sort(key=lambda record: record.student_id)
 
         low = 0
         high = len(records) - 1
@@ -127,3 +133,4 @@ class LinkedList:
 
 
 # s = Student(103, "Test", 19, "CSE", 150)
+        print("Student Not Found")
